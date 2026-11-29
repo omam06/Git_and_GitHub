@@ -4,7 +4,8 @@ print("Hello, Git!")
 print("Python is fun!")
 
 # Section 2
-print("Learning Git from rthe mian branch!")
+print("Learning Git from the main branch!")
+print("Learning Git from the conflict_practice branch!")
 
 
 
