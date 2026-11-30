@@ -23,4 +23,4 @@ print("I am working on the testing branch!")
 print("This change belongs to main.")
 
 print("This change belongs to testing.")
-print("Login feature is under development!")
+print("Login feature: coming soon!")
