@@ -1,1 +1,5 @@
 Feature A: Create practice notes
+Feature B: Add Git basics note
+Feature C: Add rebase note
+Feature D: Practise editing a commit
+Feature E: Understand Git fixup
